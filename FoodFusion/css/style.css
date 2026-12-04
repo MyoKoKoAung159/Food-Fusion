@@ -1,0 +1,328 @@
+
+.firstnav {
+  padding-left: 10%;
+  background-color: #c9d612;
+}
+
+.secondnav {
+  background-color: #44480c;
+  padding-left: 2%;
+}
+
+.firstnav .social-icons a {
+  margin: 0 5px;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.secondnav .navbar-toggler {
+  border-color: #fff;
+}
+
+.secondnav .navbar-nav .nav-link {
+  padding: 8px 15px;
+}
+
+@media (max-width: 768px) {
+  .firstnav .rbutton {
+      flex-direction: column;
+      gap: 10px;
+  }
+  .secondnav .navbar-nav {
+      text-align: center;
+  }
+}
+
+.rbutton {
+  padding-right: 5%;
+}
+
+.logo-name {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.8rem;
+  color: #031a32;
+  margin-left: 10px;
+  font-weight: 700;
+}
+
+.social-icons {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding-left: 45%;
+}
+
+.social-icons a {
+  color: #333;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #007bff;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #000;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #007bff;
+}
+
+.outer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.form-container {
+  background: rgb(143, 138, 163);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  width: 40%;
+}
+
+.cookie-consent {
+  width: 100%;
+  max-width: 600px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+}
+
+.cookie-consent a {
+  color: #00bcd4;
+}
+
+.cookie-consent button {
+  background-color: #00bcd4;
+  border: none;
+  color: white;
+}
+
+.fixed-height {
+  height: 400px; /* Adjust the height as needed */
+}
+
+.resource-card {
+  border: none;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.resource-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Image and Overlay */
+.image-container {
+  position: relative;
+  overflow: hidden;
+}
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.image-container:hover .overlay {
+  opacity: 1;
+}
+.overlay-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.overlay-description {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.download-btn {
+  background-color: #fff;
+  color: #000;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.download-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Footer */
+.card-footer {
+  font-size: 0.85rem;
+}
+
+.contact-page {
+    padding: 40px 0;
+    background-color: #f8f9fa;
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#contact-form .form-label {
+    font-weight: bold;
+}
+
+#contact-form .form-control,
+#contact-form .form-select {
+    height: auto;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#contact-form .form-control:focus,
+#contact-form .form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+#contact-form .btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.postimage {
+  height: 400px; /* Set the height you want for the image */
+  width: 80%;
+  margin-left: 10%;
+  object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+#heroCarousel .carousel-item img {
+  max-height: 400px;
+  object-fit: cover; /* Ensures the image covers the space without distortion */
+  margin: auto; /* Centers the image */
+}
+
+.custom-carousel-image {
+  opacity: 0.65; /* Slight transparency */
+  max-height: 400px; /* Limit image height */
+  object-fit: cover; /* Ensure proper scaling */
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out; /* Smooth zoom effect */
+}
+
+/* Zoom animation for carousel images */
+.animate-zoom {
+  animation: zoomEffect 5s infinite alternate;
+}
+
+@keyframes zoomEffect {
+  0% {
+      transform: scale(1);
+  }
+  100% {
+      transform: scale(1.1);
+  }
+}
+
+/* Position and style the text above the carousel */
+.custom-hero-text {
+  z-index: 10; /* Ensure text is above the carousel */
+  color: #fff; /* Fallback color */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Text shadow */
+  animation: fadeBounce 1.5s ease-in-out; /* Add fade and bounce animation */
+}
+
+/* Fade and bounce animation for text */
+@keyframes fadeBounce {
+  0% {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  50% {
+      opacity: 0.5;
+      transform: translateY(10px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Custom gradient text */
+.custom-colorful-text {
+  background: linear-gradient(90deg, #9d4638, #d34b66, #ff99ac);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .custom-carousel-image {
+      max-height: 300px; /* Smaller image for mobile */
+  }
+  .custom-hero-text h1 {
+      font-size: 2rem; /* Adjust heading size */
+  }
+  .custom-hero-text p {
+      font-size: 1rem; /* Adjust paragraph size */
+  }
+}
+
+.toggle-link {
+  text-decoration: none; /* Removes the underline */
+  color: inherit; /* Matches the text color of the surrounding content */
+  cursor: pointer; /* Changes the cursor to a pointer for better UX */
+}
+
+.toggle-link:hover {
+  text-decoration: underline; /* Optional: Adds underline on hover */
+}
+
+.postimage {
+  max-height: 400px;
+  object-fit: cover;
+  padding-top: 5%;
+}
+
+.about1 {
+  margin-top: 3%;
+  line-height: 2;
+}
+.about-us{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.teamimg{
+  height: 500px;
+  width: 80%;
+  margin-left: 5%;
+}
