@@ -104,7 +104,7 @@ A classic PHP + MySQL web application:
 
 ## 🗄️ Database
 
-The schema is in [`database/schema.sql`](database/schema.sql), reconstructed from the Entity-Relationship Diagram in the project document — check the ENUM values and column lengths against your code before using it, as a few were not legible in the diagram.
+The schema is in [`database/schema.sql`](database/schema.sql) — the exact table definitions from the real database, with all data rows removed.
 
 ![Entity-Relationship Diagram of FoodFusion](images/17-erd.png)
 
@@ -146,11 +146,9 @@ Relationships: `recipes.author_id → users.id`, `downloadable_resources.recipe_
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/MyoKoKoAung159/Food-Fusion
+   git clone https://github.com/MyoKoKoAung159/Food-Fusion.git
    cd Food-Fusion
    ```
-
-   Replace `https://github.com/MyoKoKoAung159/Food-Fusion` with your repository's URL, and `Food-Fusion` with your folder name if it differs.
 
 2. Create the database:
 

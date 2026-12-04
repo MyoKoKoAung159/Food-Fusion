@@ -1,8 +1,8 @@
 <?php
 // Database configuration
 $servername = "localhost";
-$username = "root";
-$password = "root";
+$username = "username";
+$password = "password";
 $dbname = "foodfusion_db";
 
 // Connect to the database
